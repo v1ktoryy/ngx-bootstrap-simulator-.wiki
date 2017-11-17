@@ -23,9 +23,11 @@
 > Effort 3 - needs 1 week to be done.
 
 **Description**
+Title
+> as answer to question: What? Where? When?
 
 **Summary:** 
-> briefly explain the Issue with words: What? Where? When?
+> briefly explain the Issue.
 
 **Environment:** 
 > epending on your browser, operating system, zoom level and screen size, websites may behave differently from one environment to another. Make sure your developers know your technical environment.
