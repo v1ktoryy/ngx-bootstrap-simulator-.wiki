@@ -22,8 +22,7 @@
 > Effort 2 - needs 1 day to be done.
 > Effort 3 - needs 1 week to be done.
 
-**Description**
-Title
+**Title**
 > as answer to question: What? Where? When?
 
 **Summary:** 
