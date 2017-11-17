@@ -35,7 +35,9 @@
 > Make it easy for your developers spot the problem by including the URL of the page where you found the bug. Big time saver!
 
 **Visual Proof: **
+
 > A screenshot is a proof that you had an issue but keep in mind that your developer might not be able to reproduce the issue.
 
 **Expected Results & Actual Results: **
+
 > Explain what results you expected and be as specific as possible. The app doesn’t work as expected is not useful. Also, describe what result you actually experienced.
